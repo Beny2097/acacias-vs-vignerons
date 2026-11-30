@@ -763,3 +763,24 @@ function fnc__specialcol_(values, context) {
 function fnc_project_color(values, context) {
     return false;
 };
+
+
+
+function exp_label_pointdeconflit_6_eval_expression(context) {
+    // CASE WHEN surf_exposee_m2 > 3500 THEN replace(to_string(round(surf_exposee_m2 / 10000, 2)), '.', ',') || ' ha' END
+
+    var feature = context.feature;
+    function _CASE() {
+    if (feature.get('surf_exposee_m2')  > 3500) {
+          return null;
+        }
+    else {
+     return null;
+    }
+    };
+    if (feature.properties) {
+        return _CASE();
+    } else {
+        return _CASE();
+    }
+}
